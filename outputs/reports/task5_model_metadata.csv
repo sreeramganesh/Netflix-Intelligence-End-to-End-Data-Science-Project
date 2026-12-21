@@ -1,0 +1,8 @@
+Item,Value
+Task,Task 5 - Netflix Content Type Classification
+Best model,Logistic Regression
+Target,type
+Features,"release_year, country, rating, listed_in"
+Test accuracy,0.971559
+Test macro F1,0.966892
+Random state,42

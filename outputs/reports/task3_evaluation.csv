@@ -1,0 +1,4 @@
+input_title,recommendations_count,average_similarity,unique_recommendations
+Stranger Things,10,0.858,10
+Breaking Bad,10,0.9124,10
+The Crown,10,0.9691,10
